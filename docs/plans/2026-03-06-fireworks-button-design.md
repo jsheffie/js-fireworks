@@ -5,8 +5,8 @@ Single-file webpage with a Google Doodle-style fireworks button. Clicking the bu
 
 ## Page Layout
 - Light/white page with placeholder content (heading, subtitle, cards)
-- Circular fireworks button fixed at bottom center
-- Button styled like Google's doodle button: gray circle with fireworks SVG icon
+- Circular fireworks button fixed at bottom center, styled like Google's doodle button: gray circle with fireworks SVG icon
+- Smaller circular **+** button to its right, only visible during the show, for adding more fireworks
 
 ## Fireworks System
 
@@ -29,6 +29,8 @@ Single-file webpage with a Google Doodle-style fireworks button. Clicking the bu
 ## Behavior
 - Button click starts the show
 - Button disabled during show to prevent stacking
+- **Add More button (+)** appears to the right of the main button during the show; each click launches 2 additional rockets immediately
+- Add More button hides when the show ends
 - Page content remains visible underneath
 - After show ends, canvas clears and button re-enables
 
