@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fireworks</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f8f9fa;
+      color: #202124;
+      min-height: 100vh;
+    }
+
+    .page-content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+      text-align: center;
+    }
+
+    .page-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .page-content .subtitle {
+      font-size: 1.1rem;
+      color: #5f6368;
+      margin-bottom: 48px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      text-align: left;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.875rem;
+      color: #5f6368;
+      line-height: 1.5;
+    }
+
+    /* Fireworks button */
+    #fireworks-btn {
+      position: fixed;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10000;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: none;
+      background: #e8eaed;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    #fireworks-btn:hover {
+      background: #dadce0;
+      transform: translateX(-50%) scale(1.08);
+    }
+
+    #fireworks-btn:active {
+      transform: translateX(-50%) scale(0.95);
+    }
+
+    #fireworks-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: translateX(-50%);
+    }
+
+    #fireworks-btn svg {
+      width: 28px;
+      height: 28px;
+      fill: #3c4043;
+    }
+
+    /* Canvas overlay */
+    #fireworks-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 9999;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-content">
+    <h1>Celebration Time</h1>
+    <p class="subtitle">Press the button below to launch fireworks</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Welcome</h3>
+        <p>This page demonstrates a Google Doodle-style fireworks animation using HTML5 Canvas.</p>
+      </div>
+      <div class="card">
+        <h3>How It Works</h3>
+        <p>A particle engine launches rockets that explode into colorful bursts across the screen.</p>
+      </div>
+      <div class="card">
+        <h3>The Show</h3>
+        <p>Click once for a full 8-second automated fireworks display with staggered launches.</p>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="fireworks-canvas"></canvas>
+
+  <button id="fireworks-btn" aria-label="Launch fireworks">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <!-- Fireworks/sparkler icon -->
+      <path d="M12 2 L12 8 M12 8 L9 5 M12 8 L15 5" stroke="#3c4043" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <circle cx="12" cy="2" r="1" fill="#3c4043"/>
+      <circle cx="9" cy="5" r="0.8" fill="#3c4043"/>
+      <circle cx="15" cy="5" r="0.8" fill="#3c4043"/>
+      <path d="M6 11 L3 9 M6 11 L4 13" stroke="#3c4043" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      <circle cx="3" cy="9" r="0.8" fill="#3c4043"/>
+      <circle cx="4" cy="13" r="0.6" fill="#3c4043"/>
+      <path d="M18 11 L21 9 M18 11 L20 13" stroke="#3c4043" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      <circle cx="21" cy="9" r="0.8" fill="#3c4043"/>
+      <circle cx="20" cy="13" r="0.6" fill="#3c4043"/>
+      <path d="M12 10 L12 22" stroke="#3c4043" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M9 14 L12 10 L15 14" stroke="#3c4043" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+  </button>
+
+  <script>
+    // === TASK 2: Particle engine goes here ===
+  </script>
+</body>
+</html>
