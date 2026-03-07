@@ -1,5 +1,7 @@
 # js-fireworks
 
+> "Because sometimes you just need some fireworks in your life" -- Jeff Sheffield
+
 A Google Doodle-style fireworks page built with vanilla HTML, CSS, and JavaScript using HTML5 Canvas.
 
 ## Demo
